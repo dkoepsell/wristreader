@@ -1,0 +1,8 @@
+<settings>
+    <setting propertyKey="@Properties.serverUrl" title="@Strings.ServerUrlTitle">
+        <settingConfig type="alphaNumeric" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.token" title="@Strings.TokenTitle">
+        <settingConfig type="alphaNumeric" required="true"/>
+    </setting>
+</settings>

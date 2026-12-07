@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wristreader"
+version = "0.1.0"
+description = "Stream your EPUB, MOBI and PDF books to a Garmin watch"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []                      # EPUB needs nothing beyond Python itself
+
+[project.optional-dependencies]
+all = ["pypdfium2>=4", "mobi>=0.3"]    # PDF, and MOBI/AZW3
+test = ["pytest>=7"]
+
+[project.scripts]
+wristreader = "wristreader.__main__:main"
+
+[tool.setuptools]
+packages = ["wristreader"]
+
+[tool.setuptools.package-data]
+wristreader = ["config.example.toml"]

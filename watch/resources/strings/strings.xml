@@ -1,0 +1,5 @@
+<strings>
+    <string id="AppName">WristReader</string>
+    <string id="ServerUrlTitle">Server URL (https://...)</string>
+    <string id="TokenTitle">Token</string>
+</strings>

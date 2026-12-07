@@ -1,0 +1,16 @@
+# Run WristReader as a user service:
+#   mkdir -p ~/.config/systemd/user && cp wristreader.service ~/.config/systemd/user/
+#   systemctl --user enable --now wristreader
+#   loginctl enable-linger $USER        # keep it running when you are logged out
+# Adjust ExecStart if wristreader is not in ~/.local/bin (e.g. a venv's bin/wristreader).
+[Unit]
+Description=WristReader book server for Garmin watches
+After=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/wristreader serve
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

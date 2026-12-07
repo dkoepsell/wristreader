@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+watch/bin/
+watch/gen/
+developer_key*
+*.der
+*.pem
+config.toml

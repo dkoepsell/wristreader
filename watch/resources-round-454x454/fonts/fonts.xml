@@ -1,0 +1,8 @@
+<fonts>
+    <font id="Small" filename="small.fnt" antialias="false"/>
+    <font id="Read" filename="readsans.fnt" antialias="false"/>
+    <font id="ReadBold" filename="readbold.fnt" antialias="false"/>
+    <font id="Mid" filename="mid.fnt" antialias="false"/>
+    <font id="Word" filename="word.fnt" antialias="false"/>
+    <font id="WordReg" filename="wordreg.fnt" antialias="false"/>
+</fonts>

@@ -1,0 +1,24 @@
+# WristReader server settings.  Usually at ~/.config/wristreader/config.toml
+# Use a folder, Calibre, or both. BookFusion is optional.
+
+[server]
+host = "127.0.0.1"     # keep local; publish it over HTTPS with a tunnel (docs/https.md)
+port = 8788
+token = ""             # `wristreader token --new` makes one; enter the same in the watch app
+data_dir = "~/.local/share/wristreader"
+
+[folder]
+path = ""              # e.g. "~/Books": EPUB, MOBI, AZW3 and PDF files, subfolders included
+
+[calibre]
+url = ""               # Calibre's content server, e.g. "http://localhost:8080"
+username = ""          # only if the content server asks for a login
+password = ""
+library_id = ""        # blank: the default library
+exclude_tags = ["News", "Periodical"]
+
+[bookfusion]
+token = ""             # optional: open books where you left off in BookFusion (docs/bookfusion.md)
+marker = "@here"       # a highlight with this in its note marks your exact place
+recent_days = 30
+poll_minutes = 10
